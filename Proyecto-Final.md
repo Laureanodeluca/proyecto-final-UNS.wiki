@@ -1,0 +1,1 @@
+Este repositorio de GitHub es para los archivos pertenecientes al proyecto final de la carrera de Ingeniería en Sistemas de Información, de la Universidad Nacional del Sur. 
