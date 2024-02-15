@@ -200,5 +200,5 @@ fi
 </p>
 
 #### Documentación
-[Documentación oficial de Zenity](https://help.gnome.org/users/zenity/stable/)
-[Zenity en Atareao](https://atareao.es/tutorial/dialogos-para-scripts/zenity-dialogos-para-gnome-cinnamon-mate/)
+- [Documentación oficial de Zenity](https://help.gnome.org/users/zenity/stable/)
+- [Zenity en Atareao](https://atareao.es/tutorial/dialogos-para-scripts/zenity-dialogos-para-gnome-cinnamon-mate/)
