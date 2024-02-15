@@ -199,6 +199,6 @@ fi
 <img src="https://atareao.es/wp-content/uploads/2020/08/ejemplo_13.png" alt="Paleta de colores">
 </p>
 
-#### Documentación
+### Documentación
 - [Documentación oficial de Zenity](https://help.gnome.org/users/zenity/stable/)
 - [Zenity en Atareao](https://atareao.es/tutorial/dialogos-para-scripts/zenity-dialogos-para-gnome-cinnamon-mate/)
