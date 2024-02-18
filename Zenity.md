@@ -161,11 +161,15 @@ fi
 <p align="center">
 <img src="https://atareao.es/wp-content/uploads/2020/08/ejemplo_11-289x300.png" alt="Seleccionador de colores">
 </p>
-Si se quiere simplemente mostrar una paleta de colores, usar la opción `--show-palette`:
+
+Si se quiere simplemente mostrar una paleta de colores, usar la opción `--show-palette`
+
 <p align="center">
 <img src="https://atareao.es/wp-content/uploads/2020/08/ejemplo_12-300x186.png" alt="Paleta de colores">
 </p>
+
 ## Barra de progreso
+
 Para la barra de progreso, usar la opción `--progress`. 
 
 ```
