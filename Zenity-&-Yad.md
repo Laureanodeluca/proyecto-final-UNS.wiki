@@ -1,14 +1,15 @@
-Zenity es una herramienta que permite darle una GUI a los scripts de Bash. Permite crear ventanas de dialogo más o menos interactivas únicamente usando scripts en bash. 
+Zenity es una herramienta que permite darle una GUI a los scripts de Bash. Permite crear ventanas de dialogo más o menos interactivas únicamente usando scripts en bash. Zenity es un proyecto que está un poco abandonado, por lo que se creó un fork del mismo llamado __Yad__. En este proyecto, la GUI del instalador de paquetes es realizado con Yad y Zenity en conjunto.
 
-## Instalación
+## Zenity
+### Instalación
 Se instala mediante `apt`, pero suele estar instalado en la mayoría de las distribuciones por defecto.
 
 ```
 sudo apt install zenity
 ```
 
-## Ventanas de diálogo
-### Ventanas de información
+### Ventanas de diálogo
+#### Ventanas de información
 Para crear una ventana de información se usa el parámetro `--info`. Por ejemplo:
 ```
 zenity --info \
@@ -17,7 +18,7 @@ zenity --info \
        --width=250 \
        --text="Mensaje"
 ```
-### Ventanas de error
+#### Ventanas de error
 Para crear una ventana de error se usa el parámetro `--error`. Por ejemplo:
 ```
 zenity --error \
@@ -26,7 +27,7 @@ zenity --error \
        --width=250 \
        --text="Mensaje"
 ```
-### Ventana de advertencia
+#### Ventana de advertencia
 Para crear una ventana de advertencia , usar el parámetro `--warning`. Por ejemplo:
 ```
 zenity --warning \
@@ -35,7 +36,7 @@ zenity --warning \
        --width=250 \
        --text="Mensaje"
 ```
-## Diálogo de pregunta
+### Diálogo de pregunta
 Para crear una ventana de diálogo que le consulte al usuario por si o no, usar el parámetro `--question`: 
 
 ```
@@ -50,7 +51,7 @@ else
 fi
 ```
 
-## Diálogo de entrada de datos
+### Diálogo de entrada de datos
 Para crear una ventana de diálogo con un prompt para que el usuario ingrese información, usar el parámetro `--entry`:
 
 ```
@@ -67,7 +68,7 @@ else
         echo "Cancelado."
 fi
 ```
-## Dialogo de entrada de contraseñas
+### Dialogo de entrada de contraseñas
 Funciona exactamente igual al diálogo de entrada de datos, pero se usa con el parámetro `--password`:
 ```
 password=$(zenity --password \
@@ -83,7 +84,7 @@ else
         echo "Cancelado."
 fi
 ```
-## Listas
+### Listas
 Para crear una lista, se usa el parámetro `--list`. Hay diferentes tipos de lista, se pueden usar **radio buttons**, **checkboxes** o simplemente una lista común y corriente. Por ejemplo:
 ```
 componente=$(zenity --list \
@@ -119,7 +120,7 @@ Para usar un checklist, se puede usar `--checklist`.
 
 Si se quiere que sea simplemente una lista, no usar ningún parámetro.
 
-## Selección de archivos
+### Selección de archivos
 Para crear una ventana de diálogo que solicite seleccionar un archivo, usar el parámetro `--file-selection`:
 ```
 archivo=$(zenity --file-selection \
@@ -142,7 +143,7 @@ fi
 
 Si simplemente se quiere seleccionar un directorio, usar el parámetro `--directory`.
 
-## Selección de colores
+### Selección de colores
 Para seleccionar un color, se usa el parámetro `--color-selection`. 
 ```
 color=$(zenity --color-selection \
@@ -168,7 +169,7 @@ Si se quiere simplemente mostrar una paleta de colores, usar la opción `--show-
 <img src="https://atareao.es/wp-content/uploads/2020/08/ejemplo_12-300x186.png" alt="Paleta de colores">
 </p>
 
-## Barra de progreso
+### Barra de progreso
 
 Para la barra de progreso, usar la opción `--progress`. 
 
@@ -203,6 +204,14 @@ fi
 <img src="https://atareao.es/wp-content/uploads/2020/08/ejemplo_13.png" alt="Paleta de colores">
 </p>
 
+## Yad
+Yad no suele venir instalado en todas las distribuciones, pero se puede instalar con el siguiente comando:
+```
+sudo apt install yad
+```
+Las ventanas que pueden crearse con Yad son las que se pueden crear con Zenity, y algunas más. Son demasiadas para poner en este documento, pero [la documentación oficial de Yad](https://yad-guide.ingk.se/) tiene una guía completa, detallada y ordenada sobre las diferentes ventanas que se pueden crear. 
+
 ## Documentación
 - [Documentación oficial de Zenity](https://help.gnome.org/users/zenity/stable/)
 - [Zenity en Atareao](https://atareao.es/tutorial/dialogos-para-scripts/zenity-dialogos-para-gnome-cinnamon-mate/)
+- [Documentación oficial de Yad](https://yad-guide.ingk.se/)
