@@ -22,7 +22,7 @@ Package: [NOMBRE DEL PAQUETE]
 Version: [VERSION DEL PAQUETE]
 Maintainer: [NOMBRE DEL ADMINISTRADOR DEL PAQUETE]
 ```
-Hay muchos campos más, que se puede ver en la [documentación oficial de Debian](https://www.debian.org/doc/debian-policy/ch-controlfields.html).
+Hay muchos campos más, que se pueden ver en la [documentación oficial de Debian](https://www.debian.org/doc/debian-policy/ch-controlfields.html).
 
 Poner los archivos del programa donde deberían estar instalados en la computadora. Es decir, supongamos que queremos poner el archivo `main.sh` en el directorio /opt/main.sh en la computadora. Luego, se tendría que crear el siguiente directorio: 
 ```
