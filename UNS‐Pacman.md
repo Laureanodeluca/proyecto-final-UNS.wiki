@@ -32,7 +32,7 @@ En el siguientes cuadro está el software necesario en la carrera y el soporte p
 | 1° | BlueJ | IPOO | ✔️ | ✔️ | |
 | 2° | Eclipse | Estructuras de Datos, TDP | ✔️ | ✔️ | |
 | 2° | StarUML | Modelos de Software | ✔️ | ✔️ | |
-| 2° | Infostat | Estadística | ✔️ | ✔️ | _No tiene soporte de Linux. Posiblemente se tenga que usar Wine._ |
+| 2° | Infostat | Estadística | ✔️ | ✔️ | _Usa Wine._ |
 | 2° | CodeBlocks | Orga | ✔️ | ✔️ | |
 | 3° | Logisim | Arquitectura de Computadoras | ✔️ | ✔️ | |
 | 3° | Swi-Prolog | Lógica | ✔️ | ✔️ | |
