@@ -48,8 +48,9 @@ sudo dpkg --build . .
 
 Luego del último comando, ya fue creado el archivo .deb. Para instalar:
 ```
-sudo dpkg -i [ARCHIVO].deb
+sudo apt install -f [ARCHIVO].deb
 ```
+Donde archivo es el camino absoluto del archivo .deb.
 ___
 
 Fuentes:
