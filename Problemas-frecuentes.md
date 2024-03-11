@@ -3,13 +3,13 @@ Este archivo contiene algunos problemas que pude detectar y son frecuentes en la
 # Usuario y Contraseña del LiveCD
 El LiveCD fue creado con las siguientes credenciales:
 
-Usuario: `dcic`
-Password: `dcic`
+- Usuario: `dcic`
+- Password: `dcic`
 
 El usuario tiene permisos de sudo. Además, las credenciales del usuario root son:
 
-Usuario: `root`
-Password: `dcic`
+- Usuario: `root`
+- Password: `dcic`
 
 # Boot Loop: El SO no arranca (ni siquiera como LiveCD)
 Si se inserta el puerto USB en la computadora, y al bootear DistroUNS se queda en una pantalla negra, lo más probable es que hubo problemas con el administrador de ventanas X11. Noté que esto puede pasar en computadoras con gráficos duales (lo probé con gráficos Intel/Nvidia).
