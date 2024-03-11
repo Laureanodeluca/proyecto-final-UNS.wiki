@@ -12,7 +12,7 @@ El usuario tiene permisos de sudo. Además, las credenciales del usuario root so
 - Password: `dcic`
 
 # Boot Loop: El SO no arranca (ni siquiera como LiveCD)
-Si se inserta el puerto USB en la computadora, y al bootear DistroUNS se queda en una pantalla negra, lo más probable es que hubo problemas con el administrador de ventanas X11. Noté que esto puede pasar en computadoras con gráficos duales (lo probé con gráficos Intel/Nvidia).
+Si se inserta el puerto USB en la computadora, y al bootear DistroUNS se queda en una pantalla negra, lo más probable es que hubo problemas con el administrador de ventanas X11. Noté que esto puede pasar en computadoras con gráficos duales (lo probé con gráficos Intel/Nvidia), en particular, con el método de aceleración.
 
 El problema se soluciona de la siguiente manera:
 
@@ -45,3 +45,5 @@ Guardar el archivo y salir con `ctrl`+`x`. Luego, iniciar X11 con el siguiente c
 ```
 startx
 ```
+
+Estoy trabajando en una solución a este problema. Es posible que hayan dos releases: Una iso para la gente con gráficos Intel y otra para la gente con los demás gráficos. También es posible crear un script en `init.d` que se fije si hubo problemas con iniciar xserver, y si los hubo, copia esa configuración e intenta de nuevo.
