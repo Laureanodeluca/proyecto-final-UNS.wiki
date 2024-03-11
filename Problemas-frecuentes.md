@@ -14,6 +14,10 @@ El usuario tiene permisos de sudo. Además, las credenciales del usuario root so
 # Boot Loop: El SO no arranca (ni siquiera como LiveCD)
 Si se inserta el puerto USB en la computadora, y al bootear DistroUNS se queda en una pantalla negra, lo más probable es que hubo problemas con el administrador de ventanas X11. Noté que esto puede pasar en computadoras con gráficos duales (lo probé con gráficos Intel/Nvidia), en particular, con el método de aceleración.
 
+## Solución 1 (fácil)
+Iniciar el sistema operativo en modo seguro. Suele iniciar, pero en una resolución estándar. 
+
+## Solución 2 (here be dragons)
 El problema se soluciona de la siguiente manera:
 
 Entrar a TTY 1 apretando `ctrl`+`alt`+`F1` (Si se está en una notebook, es posible que también se tenga que apretar la tecla `fn`). 
