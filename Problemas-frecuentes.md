@@ -50,4 +50,14 @@ Guardar el archivo y salir con `ctrl`+`x`. Luego, iniciar X11 con el siguiente c
 startx
 ```
 
+Si esa configuración no funciona, directamente eliminar la aceleración
+
+```
+Section "Device"
+    Identifier    "Intel Graphics"
+    Driver        "intel"
+    Option        "NoAccel" "True"
+EndSection
+```
+
 Estoy trabajando en una solución a este problema. Es posible que hayan dos releases: Una iso para la gente con gráficos Intel y otra para la gente con los demás gráficos. También es posible crear un script en `init.d` que se fije si hubo problemas con iniciar xserver, y si los hubo, copia esa configuración e intenta de nuevo.
