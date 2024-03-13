@@ -11,7 +11,7 @@ El usuario tiene permisos de sudo. Además, las credenciales del usuario root so
 - Usuario: `root`
 - Password: `dcic`
 
-# Boot Loop: El SO no arranca (ni siquiera como LiveCD)
+# No inicia el entorno gráfico
 Si se inserta el puerto USB en la computadora, y al bootear DistroUNS se queda en una pantalla negra, lo más probable es que hubo problemas con el administrador de ventanas Xorg. Noté que esto puede pasar en computadoras con gráficos duales (lo probé con gráficos Intel/Nvidia), en particular, con el método de aceleración.
 
 ## Solución 1 (fácil)
