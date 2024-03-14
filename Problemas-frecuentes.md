@@ -12,6 +12,9 @@ El usuario tiene permisos de sudo. Además, las credenciales del usuario root so
 - Password: `dcic`
 
 # No inicia el entorno gráfico
+
+> Aclaración: Este error ya fue solucionado, no debería ocurrir más. Cualquier problema, contactarme. Dejo los pasos acá abajo por las dudas.
+
 Si se inserta el puerto USB en la computadora, y al bootear DistroUNS se queda en una pantalla negra, lo más probable es que hubo problemas con el administrador de ventanas Xorg. Noté que esto puede pasar en computadoras con gráficos duales (lo probé con gráficos Intel/Nvidia), en particular, con el método de aceleración.
 
 ## Solución 1 (fácil)
