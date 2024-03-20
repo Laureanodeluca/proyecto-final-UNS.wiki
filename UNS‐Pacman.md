@@ -27,7 +27,11 @@ Si se ejecuta el siguiente comando en la consola
 ```
 uns-pacman --version
 ```
-se imprime por consola la versión de UNS-Pacman instalada.
+se imprime por consola la versión de UNS-Pacman instalada. 
+
+Además, automáticamente, al abrir UNS-Pacman, el programa chequea si se lanzó una versión más nueva que la que se tiene instalada. Si ese es el caso, entonces se muestra un cuadro de diálogo preguntando si se quiere actualizar a la versión más nueva. 
+
+Si se presiona "Aceptar", iniciará la descarga de la versión más nueva y se procederá a instalarla. Será necesario reiniciar UNS-Pacman para ver los cambios. 
 
 # Soporte
 En el siguientes cuadro está el software necesario en la carrera y el soporte por parte del proyecto (es decir, si está presente en UNS-Pacman)
