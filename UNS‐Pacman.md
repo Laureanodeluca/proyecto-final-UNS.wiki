@@ -70,6 +70,7 @@ En el siguientes cuadro está el software necesario en la carrera y el soporte p
 | 4° | TAPIR | VyVS | ✔️ | ✔️ | _Es una extensión de Eclipse_ |
 | 4° | Jenkins | VyVS | ✔️ | ✔️ | |
 | 4° | Newman | VyVS | ✔️ | ✔️ | _No es necesario instalar, se usa NPM_ |
+| 5° | Arduino IDE | Física II | ✔️ | ✔️ | |
 
 ## Programas extra
 Soporte para programas que no son estrictamente necesarios en ninguna materia, pero son útiles.
