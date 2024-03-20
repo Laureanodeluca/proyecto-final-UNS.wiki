@@ -78,3 +78,6 @@ Soporte para programas que no son estrictamente necesarios en ninguna materia, p
 | :----: | :---------: | :------------: |
 | Google Chrome | ✔️ | ✔️ |
 | GitHub Desktop | ✔️ | ✔️ |
+
+## ¿Funcionará en mi distribución?
+UNS-Pacman está diseñado usando el gestor de paquetes [APT](https://en.wikipedia.org/wiki/APT_(software)). No utiliza ningún software en particular que no exista en otras distribuciones, por lo que si se tiene instalada alguna distribución basada en Debian, seguramente funcione. 
