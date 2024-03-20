@@ -8,7 +8,7 @@ uns-pacman
 en la consola.
 
 Al ejecutarlo se va a abrir una ventana con una lista de programas
-![image](https://github.com/Laureanodeluca/proyecto-final-UNS/assets/41490085/dce0d9da-5965-4869-b724-c2b38454b9cf)
+![imagen](https://github.com/Laureanodeluca/proyecto-final-UNS/assets/41490085/1a5ba191-a31a-48ce-8ba7-4d621889b250)
 
 Por defecto, los programas vienen ordenados de acuerdo al primer año en el que se usa. Es decir, los programas que se usan en primero aparecen antes que los que se usan en segundo, etcétera. Además, los programas que no se usan necesariamente en la universidad, aparecen arriba del todo. 
 
