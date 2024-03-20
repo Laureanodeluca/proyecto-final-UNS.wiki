@@ -9,9 +9,16 @@ en la consola.
 
 Al ejecutarlo se va a abrir una ventana con una lista de programas
 ![image](https://github.com/Laureanodeluca/proyecto-final-UNS/assets/41490085/dce0d9da-5965-4869-b724-c2b38454b9cf)
-Si se hace doble click en ese programa, o si se lo selecciona y se aprieta el botón "Seleccionar", se abre una ventana de diálogo
 
-![image](https://github.com/Laureanodeluca/proyecto-final-UNS/assets/41490085/de7b88e5-963c-45f2-9cbc-867a033b9363)
+Por defecto, los programas vienen ordenados de acuerdo al primer año en el que se usa. Es decir, los programas que se usan en primero aparecen antes que los que se usan en segundo, etcétera. Además, los programas que no se usan necesariamente en la universidad, aparecen arriba del todo. 
+
+Si se hace doble click en ese programa, o si se lo selecciona y se aprieta el botón "Seleccionar", se abre una ventana de diálogo. Si el programa no está instalado, la ventana de diálogo tendrá dos botones: "Instalar" y "Cancelar".
+
+![imagen](https://github.com/Laureanodeluca/proyecto-final-UNS/assets/41490085/4ee607b1-05ef-4647-829f-70fd2fd59789)
+
+Si el programa está instalado, se abre una ventana de diálogo con dos botones: "Desinstalar" y "Cancelar"
+
+![imagen](https://github.com/Laureanodeluca/proyecto-final-UNS/assets/41490085/2212fd36-c039-4bad-bb95-5324598b8626)
 
 Si se pulsa "Instalar", se procede a instalar el programa seleccionado. Si se pulsa "Desinstalar", se procede a desinstalar el programa seleccionado. Si se pulsa "Cancelar", se vuelve a la ventana anterior. 
 
@@ -30,6 +37,7 @@ En el siguientes cuadro está el software necesario en la carrera y el soporte p
 | :---: | :--------: | :-------: | :------: | :-----: | :-----: | 
 | 1° | Lazarus | RPA | ✔️ | ✔️ | |
 | 1° | BlueJ | IPOO | ✔️ | ✔️ | |
+| 1° | Java | IPOO | ✔️ | ✔️ | | 
 | 2° | Eclipse | Estructuras de Datos, TDP | ✔️ | ✔️ | |
 | 2° | StarUML | Modelos de Software | ✔️ | ✔️ | |
 | 2° | Infostat | Estadística | ✔️ | ✔️ | _Usa Wine._ |
@@ -65,3 +73,4 @@ Soporte para programas que no son estrictamente necesarios en ninguna materia, p
 | Nombre | Instalación | Desinstalación |
 | :----: | :---------: | :------------: |
 | Google Chrome | ✔️ | ✔️ |
+| GitHub Desktop | ✔️ | ✔️ |
