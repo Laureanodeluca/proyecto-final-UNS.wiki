@@ -14,11 +14,19 @@ Por defecto, los programas vienen ordenados de acuerdo al primer año en el que 
 
 Si se hace doble click en ese programa, o si se lo selecciona y se aprieta el botón "Seleccionar", se abre una ventana de diálogo. Si el programa no está instalado, la ventana de diálogo tendrá dos botones: "Instalar" y "Cancelar".
 
-![imagen](https://github.com/Laureanodeluca/proyecto-final-UNS/assets/41490085/4ee607b1-05ef-4647-829f-70fd2fd59789)
+<p align="center">
+
+<img src="https://github.com/Laureanodeluca/proyecto-final-UNS/assets/41490085/4ee607b1-05ef-4647-829f-70fd2fd59789">
+
+</p>
 
 Si el programa está instalado, se abre una ventana de diálogo con dos botones: "Desinstalar" y "Cancelar"
 
-![imagen](https://github.com/Laureanodeluca/proyecto-final-UNS/assets/41490085/2212fd36-c039-4bad-bb95-5324598b8626)
+<p align="center">
+
+<img src="https://github.com/Laureanodeluca/proyecto-final-UNS/assets/41490085/2212fd36-c039-4bad-bb95-5324598b8626">
+
+</p>
 
 Si se pulsa "Instalar", se procede a instalar el programa seleccionado. Si se pulsa "Desinstalar", se procede a desinstalar el programa seleccionado. Si se pulsa "Cancelar", se vuelve a la ventana anterior. 
 
